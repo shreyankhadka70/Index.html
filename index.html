@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>कट्टु सरकारको संविधान</title>
+    <style>
+        :root {
+            --bg-dark: #0f172a;
+            --card-bg: #1e293b;
+            --accent-gold: #fbbf24;
+            --discord-blue: #5865f2;
+            --pure-white: #ffffff;
+        }
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--pure-white);
+            padding: 20px;
+            margin: 0;
+        }
+        .container { 
+            max-width: 1200px; 
+            margin: auto;
+        }
+        
+        .marquee-box {
+            background: var(--discord-blue);
+            padding: 12px;
+            border-radius: 10px;
+            font-weight: bold;
+            margin-bottom: 25px;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+
+        h1 { text-align: center; color: var(--accent-gold); text-transform: uppercase; margin-bottom: 30px; }
+
+        .main-layout {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        .column {
+            flex: 1;
+        }
+
+        .section {
+            background: var(--card-bg);
+            margin-bottom: 12px;
+            border-radius: 10px;
+            border: 1px solid #334155;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+        .section:hover { border-color: var(--discord-blue); }
+
+        .section-header {
+            padding: 15px 20px;
+            cursor: pointer;
+            font-size: 1.1em;
+            font-weight: bold;
+            color: var(--accent-gold);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .section-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease-out;
+            background: rgba(0, 0, 0, 0.3);
+        }
+
+        .rule-item {
+            padding: 12px 20px;
+            border-top: 1px solid #334155;
+            color: var(--pure-white); 
+            line-height: 1.6;
+        }
+
+        .footer { text-align: center; margin-top: 40px; font-size: 1.4em; color: var(--accent-gold); font-weight: bold; }
+
+        @media (max-width: 800px) {
+            .main-layout { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="marquee-box">
+        <marquee scrollamount="6"> कट्टु सरकारमा तपाईंलाई स्वागत छ! नियमहरूको पालना गरौँ र रमाइलो गरौँ। </marquee>
+    </div>
+
+    <h1>🇳🇵 कट्टु सरकारको संविधान</h1>
+
+    <div class="main-layout">
+        <div class="column">
+            <div class="section">
+                <div class="section-header" onclick="toggle(this)"><span>📝 प्रस्तावना</span><span>+</span></div>
+                <div class="section-content">
+                    <div class="rule-item">यो Discord Server कट्टु सरकार सबै कट्टु नागरिकहरूका लागि रमाइलो, सुरक्षित र सम्मानजनक वातावरण प्रदान गर्ने उद्देश्यले स्थापना गरिएको हो।</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-header" onclick="toggle(this)"><span>📜 धारा १: नागरिकको सामान्य आचरण</span><span>+</span></div>
+                <div class="section-content">
+                    <div class="rule-item">सबै कट्टु नागरिकहरूले एकअर्कालाई आधारभूत सम्मान गर्नुपर्छ।</div>
+                    <div class="rule-item">झगडा, अनावश्यक drama, वा server को माहोल बिगार्ने व्यवहार निषेध छ।</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-header" onclick="toggle(this)"><span>🤣 धारा २: मजाक (Fun Rule)</span><span>+</span></div>
+                <div class="section-content">
+                    <div class="rule-item">आपसी सहमतिमा गरिएको हल्का मजाक वा roast अनुमति हुनेछ।</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-header" onclick="toggle(this)"><span>💬 धारा ३: Discord नियम</span><span>+</span></div>
+                <div class="section-content">
+                    <div class="rule-item">Spam, flood, वा emoji spam गर्न पाइँदैन।</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-header" onclick="toggle(this)"><span>🎮 धारा ४: Roblox नियम</span><span>+</span></div>
+                <div class="section-content">
+                    <div class="rule-item">Roblox खेल्दा fair play गर्नुपर्छ।</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-header" onclick="toggle(this)"><span>🚫 धारा ६: दण्ड प्रणाली</span><span>+</span></div>
+                <div class="section-content">
+                    <div class="rule-item">नियम तोड्नेलाई चेतावनी, म्युट वा ब्यान गरिनेछ।</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="column">
+            <div class="section">
+                <div class="section-header" onclick="toggle(this)"><span>⚖️ धारा ७: नियम बनाउने प्रक्रिया</span><span>+</span></div>
+                <div class="section-content">
+                    <div class="rule-item">नयाँ नियम प्रस्ताव गर्ने अधिकार प्रधानमन्त्री सँग हुनेछ।</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-header" onclick="toggle(this)"><span>🔄 धारा ८: संविधान संशोधन</span><span>+</span></div>
+                <div class="section-content">
+                    <div class="rule-item">संविधान संशोधन प्रस्ताव प्रधानमन्त्री वा मन्त्री परिषद्ले राख्न सक्छ।</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-header" onclick="toggle(this)"><span>🏛️ धारा ९: नागरिकको हक</span><span>+</span></div>
+                <div class="section-content">
+                    <div class="rule-item">अन्याय भएमा "अदालत" च्यानलमा उजुरी दिन पाइनेछ।</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-header" onclick="toggle(this)"><span>🎖️ धारा १०: विशेष पद</span><span>+</span></div>
+                <div class="section-content">
+                    <div class="rule-item">सक्रिय नागरिकलाई 'मानार्थ नागरिक' को सम्मान दिइनेछ।</div>
+                </div>
+            </div>
+
+            <div class="section" style="border-left: 5px solid #ef4444;">
+                <div class="section-header" onclick="toggle(this)" style="color: #ef4444;"><span>🚨 धारा ११: संकटकाल</span><span>+</span></div>
+                <div class="section-content">
+                    <div class="rule-item">Raid भएमा प्रशासनले च्याट बन्द गर्न सक्छ।</div>
+                </div>
+            </div>
+
+            <div class="section" style="border-left: 5px solid var(--accent-gold);">
+                <div class="section-header" onclick="toggle(this)"><span>💎 धारा १२: Robux नियम</span><span>+</span></div>
+                <div class="section-content">
+                    <div class="rule-item">यदि कसैले व्यक्तिगत स्वार्थका लागि Robux प्रयोग गरेको पाइएमा, प्रधानमन्त्रीको निर्णय अनुसार सजाय दिइनेछ।</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">जय कट्टु सरकार ! </div>
+</div>
+
+<script>
+    function toggle(header) {
+        const content = header.nextElementSibling;
+        const icon = header.querySelector('span:last-child');
+        if (content.style.maxHeight && content.style.maxHeight !== "0px") {
+            content.style.maxHeight = "0px";
+            icon.innerText = "+";
+        } else {
+            content.style.maxHeight = content.scrollHeight + "px";
+            icon.innerText = "-";
+        }
+    }
+</script>
+
+</body>
+</html>
